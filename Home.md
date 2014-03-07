@@ -58,6 +58,8 @@ For future Wheel-Versions
 
 # Platforming and ABIs
 
+* [Discussion on OS X ABI compatibility between its pythons](https://github.com/pypa/pip/pull/1465)
+
 
 ## Logistics and Documentation
 
