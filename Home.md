@@ -52,7 +52,7 @@ Or in other words, a top down view of big problems to solve in Python Packaging.
 
 For future Wheel-Versions
 * Add a controlled, sanctioned way of making zip-importable wheels?
-* * * * * * * executable wheels? (`python mywheel.whl` or python -m mywheel.whl`?)
+* * * * * * * executable wheels? (`python mywheel.whl` or `python -m mywheel.whl`?)
 * Fix and version metadata inclusion
 * wheel filenames are currently used to tell a lot of compatibility information - is this appropriate? When you start to practically factor in platforms and ABIs, people can get huge filenames. Where / when should the line be drawn? Could this be moved away from?
 
