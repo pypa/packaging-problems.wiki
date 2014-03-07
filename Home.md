@@ -1,3 +1,5 @@
+# A Wiki of Packaging Problems
+
 Or in other words, a top down view of big problems to solve in Python Packaging.
 
 Probably not exhaustive.
