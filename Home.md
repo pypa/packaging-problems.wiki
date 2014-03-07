@@ -1,4 +1,4 @@
-# A Wiki of Packaging Problems
+# A Roadmap towards better Python Packaging
 
 Or in other words, a top down view of big problems to solve in Python Packaging.
 
