@@ -56,9 +56,13 @@ For future Wheel-Versions
 * Fix and version metadata inclusion
 * wheel filenames are currently used to tell a lot of compatibility information - is this appropriate? When you start to practically factor in platforms and ABIs, people can get huge filenames. Where / when should the line be drawn? Could this be moved away from?
 
-# Platforming and ABIs
+### Platforming and ABIs
 
 * [Discussion on OS X ABI compatibility between its pythons](https://github.com/pypa/pip/pull/1465)
+
+### Setuptools
+
+* Update output information to metadata 1.2, to work towards viable dependency information in local package database
 
 
 ## Logistics and Documentation
