@@ -56,6 +56,8 @@ For future Wheel-Versions
 * Fix and version metadata inclusion
 * wheel filenames are currently used to tell a lot of compatibility information - is this appropriate? When you start to practically factor in platforms and ABIs, people can get huge filenames. Where / when should the line be drawn? Could this be moved away from?
 
+# Platforming and ABIs
+
 
 ## Logistics and Documentation
 
