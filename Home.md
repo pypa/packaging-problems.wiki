@@ -75,7 +75,7 @@ For future Wheel-Versions
 ### Organisation of Mailing Lists & Communication Channels
 
 * Freenode irc: #pypa, #pip, #pypa-dev, #distutils
-* Mailing-lists: distutils-sig@python.org, [pypa-dev](https://groups.google.com/forum/#!forum/pypa-dev), [python-virtualenv](https://groups.google.com/forum/#!forum/python-virtualenv), others?
+* Mailing-lists: distutils-sig@python.org, catalog-SIG@python.org?,[pypa-dev](https://groups.google.com/forum/#!forum/pypa-dev), [python-virtualenv](https://groups.google.com/forum/#!forum/python-virtualenv), others?
 
 These could be restructured into two central channels per communication medium - one for users to discuss problems and questions (e.g "pypa-users" or "pypa"), and one for developers to discuss work on projects (e.g "pypa-dev"). If so, such reorganisation should be announced to people!
 
