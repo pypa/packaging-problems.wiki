@@ -1,6 +1,6 @@
 # A Roadmap towards better Python Packaging
 
-Or in other words, a top down view of big problems to solve in Python Packaging.
+Or in other words, a (likely in-exhaustive) top down view of big problems to solve in Python Packaging.
 
 **Disclaimer:** currently an overview by Matthew Iversen, not at all the canonical  opinion of the Python Packaging Authority.
 
