@@ -22,7 +22,7 @@ Or in other words, a (likely in-exhaustive) top down view of big problems to sol
 ### Problems:
 
 * Change wheel to indicate it's saving METADATA 1.2?
-* Update setuptools to output METADATA 1.2 information
+* Update setuptools to output METADATA 1.2 information, in pure .dist-info form
 * Work towards allowing more declarative specification of metadata in packages, than that currently encourages by setuptools
 * Figure out best practices for platform and ABI compatibility, requires a lot of communication, but currently going ok
 
