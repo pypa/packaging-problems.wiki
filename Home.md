@@ -2,8 +2,6 @@
 
 Or in other words, a top down view of big problems to solve in Python Packaging.
 
-Probably not exhaustive.
-
 **Disclaimer:** currently an overview by Matthew Iversen, not at all the canonical  opinion of the Python Packaging Authority.
 
 ## Metadata
