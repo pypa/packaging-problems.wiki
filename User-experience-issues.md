@@ -2,7 +2,7 @@ Work in progress toward https://wiki.python.org/psf/Pip2020DonorFundedRoadmap .
 
 Test edit. - GB
 
-"starter" notes from @pradyunsg:
+#### "starter" notes from @pradyunsg
 
 I think the ["Improve User Experience"](https://github.com/pypa/pip/milestone/10) would be a good place to go after looking at this list. There's some overlap with that list of issues and the ones I've listed here:
 
