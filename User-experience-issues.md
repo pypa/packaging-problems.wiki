@@ -8,6 +8,7 @@ I think the ["Improve User Experience"](https://github.com/pypa/pip/milestone/10
   - The tip of this iceberg is here: https://github.com/pypa/pip/issues/6041
   - Eventually became a discuss.python.org thread: https://discuss.python.org/t/2062
   - Also related: https://github.com/pypa/pip/issues/6817
+  - Also related sub-iceberg: https://discuss.python.org/t/2570
 - Revisiting pip's output format
   - An old issue with some of the past discussion: https://github.com/pypa/pip/issues/4649
     - Related note about why the structure proposed there wouldn't work.
