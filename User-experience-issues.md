@@ -34,3 +34,4 @@ I think the ["Improve User Experience"](https://github.com/pypa/pip/milestone/10
 * [Bernat Gabor on the state of Python packaging](https://www.bernat.tech/pep-517-and-python-packaging/), [past, present, and future](https://www.bernat.tech/pep-517-518/), and [growing pains](https://www.bernat.tech/growing-pain/)
 * [this issues-only repo as a whole](https://github.com/pypa/packaging-problems/issues/)
 * [PyVideo conference videos about pip](https://pyvideo.org/tag/pip/) and [packaging](https://pyvideo.org/tag/packaging/)
+* https://github.com/themanifest/package-management-glossary
