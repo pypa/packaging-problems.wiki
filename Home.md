@@ -88,3 +88,8 @@ This needs to be improved, a lot. See
 * [Lack of good deprecation policies](https://github.com/pypa/pip/issues/1611)
 
 I'm sure there are quite a few other examples I've missed that all could be addressed systematically.
+
+PIP project (start: January 2020)
+
+## Meeting notes
+- (29 January 2020)[]
