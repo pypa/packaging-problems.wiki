@@ -1,12 +1,70 @@
 # Introduction
 
-The purpose of this page is to be the beginning point for a UX contributor to the Python Packaging project. 
+The purpose of this page is to be the beginning point for a UX contributor to the Python Packaging project.
 
 It has a collection of resources explains the Python packaging ecosystem, and provides links to more detailed information.
 
+## Python information sources
+
+https://wiki.python.org/psf/
+https://wiki.python.org/
+
+- [A glossary of terms used in different package management](https://github.com/themanifest/package-management-glossary)
+- The [Python packaging glossary of terms](https://packaging.python.org/glossary/#).
+
+### Podcasts
+[The Manifest podcast](https://manifest.fm/episodes) is about software package management.
+
+It explores the technical details of package management, the stories and the history of various projects, and the communities around them too, with a package manager maintainer interview every 2 weeks.
+
+### Conference talks
+
+[FOSDEM 2020 talk on managing dependencies in Python](https://fosdem.org/2020/schedule/track/dependency_management/)
+
+
+[Panel on Package managers: resolve differences](https://fosdem.org/2020/schedule/event/package_management_panel/)
+
+
+## What is Python Packaging
+
+- [The Python Packaging user guide](https://packaging.python.org/)
+- [An overview of packaging for Python](https://packaging.python.org/overview/)
+
+If you come across a term that's not clear, look at the [Python glossary of terms](https://packaging.python.org/glossary/#).
+
+Python is a general-purpose programming language and so designed to be used in many ways.
+
+Python’s flexibility is why the first step in every Python project must be to think about the project’s audience and the corresponding environment where the project will run. This helps to avoid future headaches.
+
+Packaging is all about target environment and deployment experience. There are many answers to the questions above and each combination of circumstances has its own solutions. With this information, the following overview will guide you to the packaging technologies best suited to your project.
+
+The way Python is packaged depends on who the users of the project will be.
+
+### Packaging for "Python technical development" usage
+These are Python native distribution tools. They are mostly built for distributing reusable code, called libraries, between developer. Libraries are building blocks, not complete applications.
+
+- Python [modules](https://packaging.python.org/overview/#python-modules) are great for sharing simple scripts and snippets
+- Python [source distributions](https://packaging.python.org/overview/#python-source-distributions) - useful for distributing multiple files but difficult for wide-distribution
+- Python [binary distributions](https://packaging.python.org/overview/#python-binary-distributions) -
+
+### Packaging for "achieving users goal" usage
+Here general usage means: usage is focused on using the Python language to the achieve the users goal, as opposed to the development of Python software.
+
+These usages seem to focus on web service and mobile application development, scientific based usages, running (Python) applications, and managing computer infrastructure.
+
+- Python [frameworks](https://packaging.python.org/overview/#depending-on-a-framework) - used where applications are commonly used or are complex for a framework to become more than a convenience
+- Platforms - [Heroku, Google App Engine](https://packaging.python.org/overview/#service-platforms)
+- [Web browsers and mobile applications](https://packaging.python.org/overview/#web-browsers-and-mobile-applications)
+- [pre-installed Python](https://packaging.python.org/overview/#depending-on-a-pre-installed-python)
+- [Separate distribution ecosystems](https://packaging.python.org/overview/#depending-on-a-separate-software-distribution-ecosystem) like Homebrew (for users and developers), Anaconda (for academic, analytical and data-oriented environments)
+- [making executable Python software](https://packaging.python.org/overview/#bringing-your-own-python-executable). Examples are py2app, py2exe
+- [for running application packages as lightweight images](https://packaging.python.org/overview/#bringing-your-own-userspace) using operating-system-level virtualization. Examples are appimage, flatpak.
+- [managing computer infrastructure](https://packaging.python.org/overview/#bringing-your-own-kernel)
+- [development of hardware](https://packaging.python.org/overview/#bringing-your-own-hardware)
+
 ## Key Python installation and packaging projects
-All key python installation and packaging projects are listed with full explanation, links to repositories, IRC channels, and mailing lists on the [Python packaging wiki](https://packaging.python.org/key_projects/
-).
+
+All most relevant Python installation and packaging projects are listed with full explanation, links to repositories, IRC channels, and mailing lists on the [Python packaging wiki](https://packaging.python.org/key_projects/).
 
 ### bandersnatch
 A PyPI mirroring client designed to efficiently create a complete mirror of the contents of PyPI.

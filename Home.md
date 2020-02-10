@@ -81,7 +81,7 @@ These could be restructured into two central channels per communication medium -
 
 ### Furthering Communication
 
-This needs to be improved, a lot. See 
+This needs to be improved, a lot. See
 
 * [setuptools Features](https://github.com/pypa/packaging-problems/issues/43)
 * [Lack of Communication](https://github.com/pypa/packaging-problems/issues/21)
@@ -92,5 +92,5 @@ I'm sure there are quite a few other examples I've missed that all could be addr
 PIP project (start: January 2020)
 
 ## Meeting notes
-- (29 January 2020)[]
-- (DDMMYYYY)[]
+
+- [Meeting notes](pip-ux-related-meeting-notes)
