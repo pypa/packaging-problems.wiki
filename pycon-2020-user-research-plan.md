@@ -31,14 +31,15 @@ The goals of this part of the study are to answer these research questions:
 1. What do pip users think its purpose is?
 2. What expectation users have of pip? (What do you need from pip?)
 3. What do users use pip for?
-4. What pip commands do you use most and why?
-5. What pip features do you use most and why?
-6. If all pip commands were removed, what 1 command could you not live without?
-7. If pip went away, what would you use instead?
-8. What is your Python development setup?
-9. How pip output messages could be better?
-10. How do you find packages with pip?
-11. What is the usage of `pip search`, `pip find`?
+4. What do users wish they could use pip for?
+5. What pip commands do you use most and why?
+6. What pip features do you use most and why?
+7. If all pip commands were removed, what 1 command could you not live without?
+8. If pip went away, what would you use instead?
+9. What is your Python development setup?
+10. How pip output messages could be better?
+11. How do you find packages with pip?
+12. What is the usage of `pip search`, `pip find`?
 
 and to <???>.
 
