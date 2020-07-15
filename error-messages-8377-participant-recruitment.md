@@ -1,7 +1,7 @@
 # Description
 These are the recruitment email templates used for this research. They can be modified and reused for other research.
  
-## Initial recruitment email
+## 1. Initial recruitment email
 
 Hello everyone,
 
@@ -30,7 +30,11 @@ We will show you some new pip functionality, and ask you to try to complete a ta
 
 We'll then ask you to read a web page, and we'll ask you for your understanding of it. Finally we'll ask some related questions.
 
-There's no wrong answer in this testing! We're looking for feedback to improve the work. 
+There's no wrong answer in this testing! We're looking for feedback to improve the work.
+
+### How will the information I provide be handled?
+
+These sessions will not be recorded. The research (Bernard Tyers) will take written notes. Specific information that might identify you (Names of people, companies, countries) will be anonymised. The researcher will ask for permission to share the notes will be shared with the `pip` team members. You are in control of who sees this information.
 
 ### I want to take part! What do I do?
 
@@ -49,7 +53,7 @@ We're looking forward to speaking with you.
 best wishes,
 Bernard
 
-## Confirming session
+## 2. Confirming session
 
 Dear [NAME],
 
@@ -61,7 +65,7 @@ If you have any issues, please let me know with 24 hours notice.
 Best wishes,
 bernard
 
-## Session not available
+## 3. Session not available
 
 Dear [NAME],
 
