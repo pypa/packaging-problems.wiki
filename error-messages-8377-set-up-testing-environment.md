@@ -1,0 +1,20 @@
+- Make snapshot of base VM
+    - Name it *Snapshot 1 - pip3 & patch PRE-INSTALLATION*
+- Boot *Snapshot 1 - pip3 & patch PRE-INSTALLATION*
+    - Install pip (`sudo apt install python3-pip`)
+    - upgrade it to 20.2b2 (`pip3 install --upgrade --pre pip`)
+    - Add new pips to $PATH (`export PATH=/home/osboxes/.local/bin:$PATH`)
+    - Check paths `export $PATH`
+    - Install patch (pip install [https://github.com/pfmoore/pip/archive/nr_conflict_message.zip](https://github.com/pfmoore/pip/archive/nr_conflict_message.zip))
+- Make snapshot of *Snapshot 1 - pip and patch installed*
+    - Name it *Snapshot 2 - pip3 & patch INSTALLED*
+- Make snapshot of *Snapshot 2 - pip3 & patch INSTALLED*
+- Name this *Snapshot 3 - ResolutionImpossible TESTING*
+    - Use this for testing
+- Run test with participant
+    - Use command `pip install ward==0.46.0-beta.0 py2neo==4.3.0 --unstable-feature=resolver`
+- When test is finished
+    - shutdown machine
+    - choose *Snapshot 3*
+    - choose restore
+        - don't make backup of current state
