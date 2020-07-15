@@ -1,3 +1,8 @@
+
+# `pip` UX Team work
+[Testing resolution impossible error messages]()
+
+
 # A Breakdown of the Packaging Problems
 
 Or in other words, a (likely in-exhaustive) top down view of big problems to solve in Python Packaging.
