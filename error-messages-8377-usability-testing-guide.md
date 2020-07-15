@@ -1,110 +1,275 @@
-Original available here: [https://editor.apps.ei8fdb.org/fcfo2Y-8RyqOw0oNyCYCrA#](https://editor.apps.ei8fdb.org/fcfo2Y-8RyqOw0oNyCYCrA#)
+# Findings and recommendations
 
-## Preamble
-Thank you for taking part in our testing today. This work can only be successful with input from users so I appreciate your time.
+==**NB:** Preliminary findings and recommendations.==
 
-I'll give some background on the work we're doing. The pip team are working on improving pip's dependency resolver. As part of this we're working on improving the messages that users see when pip runs into a problem.
+----
 
-Today we'll be focusing on testing these error messages. In this testing there is no right or wrong answer. We're not testing you, or your knowledge of Python - we're testing our work - to make sure these error messages are understood and helpful for users.
+## Details of testing
 
-So it's good to hear about what works well in the error messages, but *more importantly* I'm interested in hearing what about doesn't work well. If there is something that needs to be improved, please tell me. You won't insult me!
+- research took place remotely between 5th-9th June 2020
+- scheduled 17 sessions, 10 took place (good take-up rate)
 
-I'll ask you a few questions about your use of Python and pip, and then we'll get to the testing. The session will last 25 minutes. OK?
+----
 
-Before we start, have you got any questions?
+## Method
 
-## User context questions
+- scenario based usability testing ([scenario details](https://www.notion.so/simplysecure/Testing-scenario-6e6b3910a22c40418cb7b1271588e33f) and [Usability testing guide](https://www.notion.so/simplysecure/ResolutionImpossible-error-usability-testing-guide-e6a8924d22f94c60818dda000a7c9f14)) 
 
-1. What do you do? What do you spend most your time doing?
-2. What do you use Python for?
-3. How often do come across dependency conflicts?
-4. When you do, what sources of information do you use to fix them?
-5. What is the most difficult part of dealing with dependency conflicts?
-6. What do you do when you can't resolve a conflict?
+- probed to understand participants' exposure to dependency conflicts
 
-Great, thanks for telling me that. It's very helpful to understand how people deal with dependency conflicts. Now we'll move onto the testing.
+- setup virtual machine with pip and error message patch
 
-## Testing
+- sessions were not recorded - written notes were taken with consent
 
-As I mentioned earlier, today we'll be testing pip's the error messages displayed when pip runs into a problem with package installing.
+----
 
-We're going to use a scenario for this testing. I'll explain everything now.
+## Usability testing objectives
 
-### Testing scenario
+Testing focused on:
+- ResolutionImpossible error message content
 
-<details>
-  <summary>Here is the scenario we will use</summary>
-  
-One of your friends, Bernard, wants to use a Python application.
-He is following instructions to install it, and has ran into a problem. He's not an expert in Python.
+- Possible solution documentation on how to solve it ([iteration 1](https://hackmd.io/-ChkslWrQf2Zpysy2dQ5ZQ))
 
-The instructions tell him he must run the command:
+----
 
-`pip install ward==0.46.0-b.0 py2neo==4.3.0 --unstable-feature=resolver`
+## Participants
 
-He's tried this but he gets an error message and doesn't understand what went wrong. He is now asking for your help.
+Good variation in professions and level of Python experience. As a sample:
+- a number of professional Python developers (Python user 8+ years)
+- Data scientist (Python user +20 years, package maintainer, Django core developer)
+- Nuclear scientist (Python user +10 years, Gentoo developer)
+- Product engineer (Python user +10 years, maths and physics background)
 
-He will do a screen-share with you so you can see what's happening and help.
+----
 
-## Objective
+## ...continued
 
-Help him understand what went wrong, and how he might fix this.
+- Devops engineer (Python user 3+ years)
+- Recently graduated engineer (Maintainer of astrophysics Python packages)
+- IT support technician for military organisation (Python user +3 years)
 
-</details>
+----
 
-I am going to play the part of your friend. I will share my screen with you and you'll attempt to guide me through the steps. I'll ask you to also think out loud as.
+## Findings
 
-OK, so far? Good!
+**Error message**
+- high-level findings
+- detailed findings
 
-I'll start by sharing my screen:
+**Documentation**
+- high-level findings
+- detailed findings
 
-(SHARE VM SCREEN)
+----
 
-Can you see the osboxes CLI? Great.
+### Error message
+**High-level findings**
+1. Users did not understand the meaning of `~=` 
+2. The possible solution documentation link was lost in the error message
+3. Most users had no understanding of `Error: no distribution found` message
+4. Format of constraints was difficult to read
+5. Some experienced users asked for concrete actions to be displayed in the error message
+6. Use of red text made error message reduced readability
 
-As I mentioned, I'm trying to follow these instructions to install this application. It's telling me to run this command and to use the "unstable resolver feature":
+----
 
-`pip install ward==0.46.0-beta.0 py2neo==4.3.0 --unstable-feature=resolver`
+**Detailed findings**
 
-I guess I'll start with the command.
+==1. Users did not understand the meaning of `~=`==
+- 15 of 17 did not understand this
+    - This clouds understanding of the issue meaning they could not identify the right troubleshooting path
+    - This was across all-levels of Python experience and profession 
 
-(run command)
+---- 
 
-(Indicate on the error message on the screen) It's giving me this error message again.
+Quotes
 
-### Prompts
+> I don't know what ~= means. Is it aprox. equal to 2.3.1?
+My explanation of what has gone wrong will be clouded by that.
 
-- Can you tell me what has happened?
-- What does the first line for package ward means? Can you explain it to me?
-- What does the ~= mean in the second line mean?
-- How are we going to solve this?
-- Is there anything in the error message that gives you a clue of what to do next?
-    - There's a link there. What if I click on it?
-- Before I click on the link, what do you expect to find there?
+*- Participant 10* (Product design engineer)
 
-I'll paste the link for you into the Google meet chat:
+> ~= around 2.3.1 or similar, 2.3.X, or maybe older. its confusing.
+ 
+*- Participant 11* (Devops engineer)
 
-Generic package names:
-[https://hackmd.io/@M95RnJ03QpCMXfii_RnsGw/HJhwX0hnI](https://hackmd.io/@M95RnJ03QpCMXfii_RnsGw/HJhwX0hnI)
+> I'm thinking it could mean "not equal", but that doesn't make sense. [...] I don't remember what `~=` means.
+*- Participant 16* (Software engineer with comp. sci PhD)
 
-Specific package names:
-[https://hackmd.io/-ChkslWrQf2Zpysy2dQ5ZQ?view](https://hackmd.io/-ChkslWrQf2Zpysy2dQ5ZQ?view)
+----
 
-(after clicking on the link)
+**..continued**
 
-## Testing documentation
+==2. The possible solution documentation link was lost in the error message==
+- Due to current error message layout (link runs on 2 lines) 4 users missed the text
 
-I'd like you to read this now. As you are reading it please tell me if you have any thoughts about what you are reading.
+----
 
-### Prompts
+**..continued**
 
-- What is the most useful information on this page?
-- What is the least useful information on this page?
-- Is there any information you don't understand?
-- From the information on this page, what option do you recommend me to try?
+==3. 14+ users had no understanding of `Error: no distribution found` message==
+- when asked they did not understand or made no mention of the message
+- 3 professional Python developers said there were 2 error messages being displayed (the conflict & distribution not found)
 
-## End
+----
 
-So that's the end of the test. Thanks for your time. Do you have any closing thoughts?
+**..continued**
 
-I appreciate your time and comments. We will use them to improve our work. If you are interested in taking part in more research, keep an eye out for another email. Bye!
+==4. Format of constraints was difficult to read==
+
+- 1 participant suggested reording constraints, lowest to highest
+
+> reading left-to-right the constraints should be lowest to highest
+
+*- participant 12*
+
+----
+
+- 1 participant mentioned constraints - `<3.0.0.,>=2.4.2` were hard to read
+
+> could be confusing - syntax of ward not clear its <3.0.0.,>=2.4.2. I had to read it a few times, I didn't see the `,` between them. There is no reason you couldn't have used the same syntax (for py2neo constraints as) for ward? 
+
+*- participant 11*
+
+----
+**..continued**
+
+==5. Some experienced users asked for concrete actions to be displayed in the error message==
+- 3 participants asked why error cause 2 solutions couldn't be provided *in the error message*
+
+
+----
+**..continued**
+
+==6. Use of red text made error message difficult to read==
+- 6 participants commented on the use of red making the error message difficult to read
+
+> I've noticed that on windows red text on black is not too helpful. I have to use the  --no-colour flag.
+
+*- participant 10*
+
+> for gods sake dont use red. You din't know what the background is so dont' use red.
+
+*- participant 12*
+
+----
+
+## Documentation
+
+**High-level findings**
+- Most users found documentation useful
+- Over-emphasis on documentation containing "the issue I have right now"
+    - Users were looking for consistency between their situation and the documentation
+    - We modified the docs ([iteration 2](https://hackmd.io/@M95RnJ03QpCMXfii_RnsGw/HJhwX0hnI)) to be generic and it still worked
+
+----
+
+**..continued**
+- Providing the operators in the documentation was helpful
+    - some felt they were "in the way" of the solution
+- Experienced Python users saw recommendation for forking package (solution 2) seen as:
+    - unnecessary by experienced Python users
+    - unhelpful and possibly dangerous for unexperienced users
+
+----
+
+**..continued**
+- The error causes were verbose but helpful
+- Experienced participants thought link for Dependency Hell was useful (and funny)
+- Force install information seen as confusing
+    - Why can't I do it?
+    - This might be something I wanted to try
+    - If I can't do it, why tell me about it?
+
+----
+
+## Recommendations
+
+- Error message: recommendations
+- Documentation: recommendations
+
+----
+
+**Error message: recommendations**
+1. Include small number of concise suggestions on how to solve this *in* the error message
+    - e.g. 1. loosen your requirements, 2. remove your rquirements and allow pip to figure it out, and 
+    - provide link to documentation for further reading
+
+Why? This will help experienced users straight away, and will support less-experienced users by providing more context in documentation.
+
+----
+
+**..continued**
+
+2. Include `ResolutionImpossible` (or another label) in the error message
+
+Why? This will support ALL users with a concise label they can use for searching for more information.
+
+----
+
+**..continued**
+
+3. There is still a strong case for explaining operators in plain language, especially `~=`
+
+:::info
+Why?
+:::
+
+Participants of ALL levels of experience did not understand them. This meant they could not call on their experience to identify the right solution/way to solve the issue.
+
+At minimum there is a strong case for changing how operators are displayed.
+
+---- 
+
+**..continued**
+
+4. Improve how the dependencies are displayed
+:::info
+Why?
+:::
+ToBeAdded - 1. `<,<,` 2. left to right - lower to higher
+
+----
+
+**..continued**
+
+5. The layout of the error message needs to be improved
+    - remove the `Error: no distribution found` message
+        - this can be dealt with as separate GH Issue 
+    - reorder the content in the message
+        - ToBeAdded
+
+----
+
+**Documentation: recommendations**
+
+1. Remove the "disclaimer" paragraph
+
+:::info
+Why?
+:::
+Users did not find this discialmer reassuring. They are using an "official" tool, which has brought them to an "official" page, they expect these to be recommended.
+
+----
+
+**..continued**
+
+2. Remove the "forking package and loosening dependencies yourself"
+
+:::info
+Why?
+:::
+Does not help users. Instead we should focus on explaining to users how to request the package maintainer loosen *their* dependencies.
+
+----
+
+**..continued**
+
+3. Make sure the URL relates to solving dependency conflicts
+
+:::info
+Why?
+:::
+A number of participants said they ignore links in the CLI, as they are often generic/unhelpful. After visiting the link, one commented:
+
+> Just because I'm not a fan of clicking on links in commandline, doesn't mean I can't learn.
