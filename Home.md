@@ -1,6 +1,6 @@
 
 # `pip` UX Team work
-[Testing resolution impossible error messages](ux-team-2020/error-messages-resolution-impossible-8377)
+[Testing resolution impossible error messages](error-messages-resolution-impossible-8377)
 
 
 # A Breakdown of the Packaging Problems
