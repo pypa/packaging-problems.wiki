@@ -1,7 +1,5 @@
 # Findings and recommendations
 
-==**NB:** Preliminary findings and recommendations.==
-
 ----
 
 ## Details of testing
@@ -13,12 +11,9 @@
 
 ## Method
 
-- scenario based usability testing ([scenario details](https://www.notion.so/simplysecure/Testing-scenario-6e6b3910a22c40418cb7b1271588e33f) and [Usability testing guide](https://www.notion.so/simplysecure/ResolutionImpossible-error-usability-testing-guide-e6a8924d22f94c60818dda000a7c9f14)) 
-
+- scenario based usability testing ([scenario details](error-messages-8377-usability-testing-scenario) and [Usability testing guide](error-messages-8377-usability-testing-guide))
 - probed to understand participants' exposure to dependency conflicts
-
 - setup virtual machine with pip and error message patch
-
 - sessions were not recorded - written notes were taken with consent
 
 ----
@@ -27,7 +22,6 @@
 
 Testing focused on:
 - ResolutionImpossible error message content
-
 - Possible solution documentation on how to solve it ([iteration 1](https://hackmd.io/-ChkslWrQf2Zpysy2dQ5ZQ))
 
 ----
@@ -39,11 +33,6 @@ Good variation in professions and level of Python experience. As a sample:
 - Data scientist (Python user +20 years, package maintainer, Django core developer)
 - Nuclear scientist (Python user +10 years, Gentoo developer)
 - Product engineer (Python user +10 years, maths and physics background)
-
-----
-
-## ...continued
-
 - Devops engineer (Python user 3+ years)
 - Recently graduated engineer (Maintainer of astrophysics Python packages)
 - IT support technician for military organisation (Python user +3 years)
@@ -60,8 +49,6 @@ Good variation in professions and level of Python experience. As a sample:
 - high-level findings
 - detailed findings
 
-----
-
 ### Error message
 **High-level findings**
 1. Users did not understand the meaning of `~=` 
@@ -71,11 +58,9 @@ Good variation in professions and level of Python experience. As a sample:
 5. Some experienced users asked for concrete actions to be displayed in the error message
 6. Use of red text made error message reduced readability
 
-----
-
 **Detailed findings**
 
-==1. Users did not understand the meaning of `~=`==
+1. Users did not understand the meaning of `~=`
 - 15 of 17 did not understand this
     - This clouds understanding of the issue meaning they could not identify the right troubleshooting path
     - This was across all-levels of Python experience and profession 
