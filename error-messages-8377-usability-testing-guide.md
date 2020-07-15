@@ -28,10 +28,13 @@ Great, thanks for telling me that. It's very helpful to understand how people de
 
 As I mentioned earlier, today we'll be testing pip's the error messages displayed when pip runs into a problem with package installing.
 
-We're going to use a scenario for this testing. I'll explain everything now. 
+We're going to use a scenario for this testing. I'll explain everything now.
 
 ### Testing scenario
 
+<details>
+  <summary>Here is the scenario we will use</summary>
+  
 One of your friends, Bernard, wants to use a Python application.
 He is following instructions to install it, and has ran into a problem. He's not an expert in Python.
 
@@ -47,11 +50,7 @@ He will do a screen-share with you so you can see what's happening and help.
 
 Help him understand what went wrong, and how he might fix this.
 
-I'd like you to open this page:
-
-[https://editor.apps.ei8fdb.org/s/HypgAvo3L](https://editor.apps.ei8fdb.org/s/HypgAvo3L)
-
-and read it for me. If you have any questions please ask.
+</details>
 
 I am going to play the part of your friend. I will share my screen with you and you'll attempt to guide me through the steps. I'll ask you to also think out loud as.
 
@@ -71,7 +70,7 @@ I guess I'll start with the command.
 
 (run command)
 
-It's giving me this error message again.
+(Indicate on the error message on the screen) It's giving me this error message again.
 
 ### Prompts
 
