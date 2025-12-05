@@ -1,4 +1,4 @@
-
+![alt](url)
 # `pip` UX Team work
 [Testing resolution impossible error messages](error-messages-resolution-impossible-8377)
 
